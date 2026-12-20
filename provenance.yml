@@ -83,6 +83,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -93,6 +96,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -156,6 +162,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/mikmak-lifecycle.yml:
@@ -225,12 +234,45 @@ artifacts:
   openapi/mikmak-shoppable-recipe-reports-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/mikmak-authentication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-availabilities-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-cart-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mikmak-commerce-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mikmak-custom-reports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-experiences-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-facet-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-historical-pricing-reports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mikmak-insights-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mikmak-offers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-product-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-product-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mikmak-shoppable-recipe-reports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/mikmak-packages.yml:
     method: searched
     evidence: declared in the artifact
